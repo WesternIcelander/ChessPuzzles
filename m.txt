@@ -1,6 +1,6 @@
 #m1
 built 2026-12-07
-source lichess_db_puzzle 2026-12
+source lichess_db_puzzle 2026-12-01T20:55:29Z
 rating 350 399 slots 0 19
 rating 400 449 slots 20 46
 rating 450 499 slots 47 79
@@ -53,3 +53,4 @@ rating 2750 2799 slots 7720 7739
 rating 2800 2849 slots 7740 7759
 rating 2850 2899 slots 7760 7779
 rating 2900 3199 slots 7780 7799
+daily 2020 2026
