@@ -1,0 +1,201 @@
+#v1
+FBp5Y;5k2/5p1p/3P2p1/1q6/3Q4/7P/6PK/8 b - - 0 36;b5d7 d4h8;576;endgame master mate mateIn1 oneMove queenEndgame
+U4OCR;rn1q1rk1/pp3ppp/2p1p3/4P1N1/2PP2b1/P2Q4/1P4PP/R1B2RK1 b - - 0 15;h7h6 d3h7;595;mate mateIn1 middlegame oneMove
+bMwu2;8/5p1p/5kpK/5r2/8/4R2P/5PP1/8 w - - 3 46;f2f3 f5h5;581;endgame mate mateIn1 oneMove rookEndgame
+0jdCQ;r3r1k1/pp2qRpp/2n5/2pp2N1/3P4/2P1B3/PP1KQ2P/7R b - - 0 19;e7e3 e2e3 e8e3 d2e3;550;advantage middlegame short
+dlLDV;r3k2r/p1p2p2/2p2R2/2b3B1/3p4/3P2Pq/PPP1P1bP/RN1Q2K1 w kq - 1 18;f6f2 h3h2;576;kingsideAttack mate mateIn1 middlegame oneMove
+PntjD;2r1k2r/3bp2p/p2p1npQ/8/1pq1P1P1/1NN2P2/PPP5/2KR3R w k - 0 19;c3d5 c4c2;558;mate mateIn1 middlegame oneMove queensideAttack
+9nQXY;r1b2rk1/ppq1ppbp/2n3p1/1BP5/1P2p1n1/P1N1B3/2P1NPPP/R2Q1RK1 w - - 7 12;c3d5 c7h2;575;kingsideAttack mate mateIn1 middlegame oneMove
+AFlNs;k6r/ppR4R/b2r2p1/8/P2Pp3/8/1P4PP/6K1 b - - 0 24;h8h7 c7c8;566;backRankMate endgame mate mateIn1 oneMove
+cEWTL;r1bqkb1r/pp1np2p/2pp2Q1/3np3/3P1P2/2NB4/PPP3PP/R1B1K1NR b KQkq - 0 9;h7g6 d3g6;587;bodenMate mate mateIn1 middlegame oneMove
+mh2hJ;r3R1k1/3Q1pp1/p6p/8/2pP1b2/8/PqB2PPP/6K1 b - - 1 24;a8e8 d7e8;562;endgame mate mateIn1 oneMove
+5CyLz;r2qk2r/pp1b1ppp/1bnN1n2/8/1P1p4/1Q3N2/PB1P1PPP/R3KB1R b KQkq - 6 12;e8f8 b3f7;560;master mate mateIn1 oneMove opening
+O76fa;2r3k1/1p3pp1/p5qp/4Q1B1/8/8/1Pr3PP/1R2R2K w - - 0 30;g5h4 g6g2;584;mate mateIn1 middlegame oneMove
+u96CP;4r1k1/pp3ppp/6r1/2pPp1q1/2P1P3/1P1Q3P/P5PK/3R1R2 w - - 5 23;f1f3 g5g2;583;endgame mate mateIn1 oneMove
+vHlXm;r3k2r/ppb2p2/Bnp1ppp1/4q3/4P3/1QN4P/PP3PP1/3R1RK1 w kq - 2 18;a6b7 e5h2;572;mate mateIn1 middlegame oneMove
+03Hed;1r3r1k/1b5p/p1qbBnp1/4pNB1/3p4/7Q/PP3PPP/R4RK1 w - - 12 24;h3h6 c6g2;573;kingsideAttack master mate mateIn1 middlegame oneMove
+HpLQ9;7k/5K1p/8/5p2/5P2/3p3P/1Rb1q3/8 b - - 3 57;e2e4 b2b8 e4e8 b8e8;558;endgame mate mateIn2 short
+OCWb2;r1b3k1/pp3Qpp/1qn1P3/2ppb3/8/3P2P1/PPP3BP/R1B4K b - - 1 16;g8h8 f7e8;599;backRankMate mate mateIn1 middlegame oneMove
+gL0pA;r4rk1/1p2qppp/2p2n2/p2ppPQN/4P3/PP1P3P/2P3P1/2R2RK1 b - - 1 23;h7h6 g5g7;593;kingsideAttack mate mateIn1 middlegame oneMove
+YtTg4;r2q1rk1/1bp2ppn/3p3p/p1bPpQ2/PpP1B3/1P2P3/4NPPP/RN3RK1 b - - 5 14;b7c8 f5h7;558;kingsideAttack mate mateIn1 middlegame oneMove
+3k2Uh;r3kb1r/pppn3p/3q1N2/6p1/Q7/4p3/PPP2PPP/2KR3R b kq - 3 16;d6f6 a4d7;587;mate mateIn1 middlegame oneMove
+eRPhg;1r1r2k1/p4ppp/3b4/3pq3/2P1p3/1P5P/P2NQPP1/R4RK1 w - - 1 20;c4d5 e5h2;558;mate mateIn1 middlegame oneMove
+tCDip;r1b1k2r/pppp1ppp/2nb1n2/4q3/3NP3/2NBB3/PPP2PPP/R2QK2R w KQkq - 7 8;e1g1 e5h2;557;kingsideAttack mate mateIn1 oneMove opening
+bbC1W;r1b3kr/pp1pq1bp/3N2p1/2p1N3/3p4/5Q2/PPP2PPP/R1B1R1K1 w - - 1 17;e5f7 e7e1;576;hangingPiece kingsideAttack mate mateIn1 oneMove opening
+I6ugm;2kr3r/ppp2ppp/3b1n2/4q3/1nPN4/P1N1B3/1P2QPPP/R4RK1 w - - 1 14;a3b4 e5h2;587;kingsideAttack mate mateIn1 middlegame oneMove
+NiWQZ;2rq1r1k/1p2b1pp/p1p1Pp2/3p4/6QP/2B5/PP3PP1/2R1R1K1 b - - 0 22;f6f5 g4g7;564;kingsideAttack mate mateIn1 middlegame oneMove
+wzxgP;8/8/pk2Pbp1/3p4/KP3N2/8/8/8 b - - 2 51;g6g5 f4d5 b6c6 d5f6;576;crushing endgame fork short
+OAIVu;rn1q1rk1/pb1p1ppp/1p1bp3/1P6/2P1n1Q1/P3P2P/1B3PP1/RN2KBNR b KQ - 2 11;d6c7 g4g7;564;kingsideAttack mate mateIn1 oneMove opening
+VEOgw;r6r/6p1/1p1Q4/3pPk2/8/8/6PP/1N5K w - - 4 31;b1d2 a8a1 d2b1 a1b1;599;endgame mate mateIn2 short
+Ko1kU;3r2kr/pp2Qppp/q1p2n2/8/3P1BbP/5N2/1PP3P1/2KRR3 b - - 5 19;d8e8 e7e8 f6e8 e1e8;586;backRankMate mate mateIn2 middlegame short
+5GYoM;rnbr2k1/ppp1qp1Q/4p3/3pP1Pp/3P4/3B1P2/PPP3P1/2KR2N1 b - - 1 16;g8f8 h7h8;585;mate mateIn1 middlegame oneMove
+SdHSC;3r1q2/pp2k3/3p1r2/2p1p3/6Q1/2PR4/P1P3PP/3R3K w - - 4 34;g4e4 f6f1 d1f1 f8f1;573;endgame mate mateIn2 short
+jsX2F;r2qk2r/p1p1bppp/2p2n2/3P4/6b1/4Q3/PPP2PPP/RNB1KB1R w KQkq - 3 9;d5c6 d8d1;553;mate mateIn1 oneMove opening
+hL7i4;4Qnk1/4Bppp/8/p2rP3/1q6/8/6PP/4RB1K b - - 1 35;b4e1 e8f8;567;endgame master mate mateIn1 oneMove
+gWg79;6k1/3Q4/3p4/p7/1pPbP1p1/1P1P2Nq/7P/5r1K w - - 0 38;g3f1 h3f1;562;endgame master mate mateIn1 oneMove
+6wIgW;r1b1k2r/pp3ppp/2N2p2/2b5/8/2P1B3/PP3PPP/3RKB1R b Kkq - 0 11;c5e3 d1d8;551;master mate mateIn1 middlegame oneMove
+vtGWz;r3kb1r/1b1pppp1/p4B1p/qp6/3QP3/2N2N2/PPP2PPP/2KR3R b kq - 0 12;g7f6 d4d7;562;mate mateIn1 middlegame oneMove
+903Y8;r2qkbnr/2p2pp1/p1np3p/1p2p3/3PP3/1BP2Q1P/PP3PP1/RNB1K2R b KQkq - 0 9;e5d4 f3f7;576;attackingF2F7 master mate mateIn1 middlegame oneMove
+M6YzD;r4r2/ppp1q1p1/1k1b3p/3PP3/6Q1/2N5/PPP3PP/R1B3K1 w - - 1 17;e5d6 e7e1;559;mate mateIn1 middlegame oneMove
+0FiCr;7k/pp3p1p/2q2QnB/2pr4/P4P2/6P1/1PP4P/4R1K1 b - - 0 25;c6f6 e1e8 g6f8 e8f8;575;endgame mate mateIn2 pillsburysMate short
+w05Qe;1k2r3/bp3pp1/p1pR1q1p/2P1p3/8/3QN3/PP3PPP/6K1 b - - 1 29;e8e6 d6d8 f6d8 d3d8;553;endgame mate mateIn2 queensideAttack short
+dd9y6;1r2r1k1/2b1qp1p/1p4p1/pRp5/P1P1B3/3P1Q1P/5PP1/1R4K1 w - - 3 33;e4d5 e7e1 b1e1 e8e1;567;kingsideAttack mate mateIn2 middlegame sacrifice short
+cdUHf;8/5k2/8/4PP2/r2pK1p1/6R1/8/8 w - - 1 53;e4d3 a4a3 d3e4 a3g3;557;crushing endgame rookEndgame short skewer
+ck7eP;2r3k1/5ppp/rqp1p3/5P2/3PR3/pP2Q3/P5PP/2R3K1 b - - 0 23;e6f5 e4e8 c8e8 e3e8;593;endgame mate mateIn2 short
+5dsvS;4b3/p7/5p2/k1p5/2P2P2/1K6/P1B5/8 w - - 3 38;c2d1 e8a4 b3b2 a4d1;583;bishopEndgame crushing endgame short skewer
+9MPOs;r2q1r1k/bp2n1pp/p1pp2p1/8/2B1P2R/P1NP3Q/1PP3PP/R6K b - - 1 18;h7h6 h4h6 g7h6 h3h6;566;kingsideAttack mate mateIn2 middlegame sacrifice short
+p6xmJ;4r2k/p3P1pp/1p6/8/7P/P2p1RP1/1P6/6K1 b - - 0 32;d3d2 f3f8 e8f8 e7f8q;589;advancedPawn endgame mate mateIn2 promotion rookEndgame short
+x9JMe;r4rk1/1b1q1pp1/p2p1b1p/1ppP4/8/P1PQ4/1P1B1PPP/RB2R1K1 b - - 0 18;c5c4 d3h7;565;mate mateIn1 middlegame oneMove
+GKwZ2;1r1q1rk1/p3bppp/2p1bB2/3p4/7Q/2NB3P/PP3PP1/2R2RK1 b - - 0 17;e7f6 h4h7;550;kingsideAttack mate mateIn1 middlegame oneMove
+aKwO9;r2qr1k1/pb2bpp1/1pp1pn1p/3pP3/8/2PQP2P/PPBN1PP1/RN3RK1 b - - 0 15;f6d7 d3h7 g8f8 h7h8;589;kingsideAttack mate mateIn2 opening short
+CyONo;2Q3rk/4R2n/p5qp/1p1P4/4Np2/7P/PPP2PP1/R5K1 w - - 1 29;c8d7 g6g2;559;kingsideAttack mate mateIn1 middlegame oneMove
+73dnG;8/6p1/3K2k1/8/8/2P5/8/8 b - - 1 60;g6h5 c3c4 g7g5 c4c5 g5g4 c5c6 g4g3 c6c7;589;advancedPawn crushing endgame pawnEndgame quietMove veryLong
+FotKh;r3kbnr/1b1p3p/2qPp1p1/p3Pp2/1p6/5NN1/1PP2PPP/R1BQR1K1 w kq - 0 16;f3d4 c6g2;598;kingsideAttack mate mateIn1 middlegame oneMove
+PzFvA;r4rk1/ppp1b1p1/2q1p2p/5p2/3PNn2/2PB4/PPQ2PPP/R3R1K1 w - - 0 17;e4d2 c6g2;579;kingsideAttack mate mateIn1 middlegame oneMove
+nLpzL;6k1/1pb2pp1/p2q3p/8/1P1N4/2PQB2P/P5P1/7K w - - 5 38;d3e4 d6h2;582;endgame mate mateIn1 oneMove
+OfhZD;4rk1R/1p2rpq1/p4Q2/3P4/2P4P/1P2p3/P3B1PK/8 b - - 7 37;g7h8 f6h8;576;endgame hangingPiece mate mateIn1 oneMove
+T7jGH;r4rk1/pb1n1ppp/1p4q1/7n/2BN4/P2P3P/1BP2PP1/R2Q1RK1 w - - 1 18;f1e1 g6g2;568;kingsideAttack mate mateIn1 middlegame oneMove
+rRIYg;8/5Rpp/4p3/2PpN2k/3Pb2P/4P1P1/1r3P2/6K1 w - - 1 29;f7g7 b2b1 g1h2 b1h1;590;endgame mate mateIn2 operaMate short
+P5EaR;r2r2k1/2R3p1/2Q2q1p/3pp3/1B3P2/P7/1b4PP/5R1K w - - 0 32;f4e5 f6f1;571;hangingPiece mate mateIn1 middlegame oneMove
+41kFq;8/P5b1/2q1k2p/Q2pp1p1/4b3/4P1B1/5PPP/6K1 w - - 0 32;a7a8q c6c1 a5e1 c1e1;557;endgame mate mateIn2 short
+IRcFL;8/8/3k2p1/5p2/1PR1pP2/1r2K2P/3B2P1/8 w - - 9 48;e3d4 b3d3;599;endgame epauletteMate mate mateIn1 oneMove
+g1qWP;Q4r2/1pkr4/p1q3p1/5p1p/P4n2/1PNP4/2P2PPP/2R1R1K1 w - - 2 26;a8f8 c6g2;591;kingsideAttack mate mateIn1 middlegame oneMove
+qD5FN;2rr2k1/5ppp/p1q2n2/3p4/2PQp3/P3N2P/5PP1/3RR1K1 b - - 0 24;d5c4 d4d8 c8d8 d1d8;557;advantage kingsideAttack middlegame short
+nTu27;3r2k1/1p6/p2bppP1/2p3r1/8/2BR4/PP4P1/3R2K1 b - - 1 36;d6h2 g1h2 d8d3 d1d3;571;advantage endgame hangingPiece master short
+veX05;1R6/5Npk/7p/5P2/3B2Pb/7P/r3n3/7K b - - 4 39;e2d4 b8h8;594;endgame master mate mateIn1 oneMove
+3skgw;1r3r1k/Q5pp/8/8/4p3/2Np4/P2R1PPP/6K1 w - - 1 27;c3e4 b8b1 d2d1 b1d1;581;endgame mate mateIn2 short
+JVrnb;7k/ppp1p1bp/3q2p1/3n4/3P2n1/1Q2Pr2/PP1B1PPP/2R2RK1 w - - 0 17;g2f3 d6h2;561;kingsideAttack mate mateIn1 middlegame oneMove
+Gb4nh;rn2k1nr/pp4p1/3qppp1/3pN3/3P4/8/PPPQ1PPP/RN3RK1 w kq - 0 12;e5g6 d6h2;566;kingsideAttack mate mateIn1 middlegame oneMove
+0ERej;q4rk1/1b3p1Q/4nBp1/2p1Pp2/8/2P1R3/1P3PPP/1N4K1 b - - 0 24;g8h7 e3h3 h7g8 h3h8;558;mate mateIn2 middlegame operaMate short
+hLTWk;r1bq2k1/p4ppp/2p2N2/8/8/3B4/PPPb1PPP/R3Q1K1 b - - 0 14;d8f6 e1e8;570;mate mateIn1 middlegame oneMove
+HragE;1rb2rk1/p1p3pp/3q4/3p4/B2Pp1n1/P1P1B3/5PPP/R2Q1RK1 w - - 5 16;h2h3 d6h2;565;mate mateIn1 middlegame oneMove
+l53cA;8/pp6/2p5/2PpN1k1/1P1Pn3/P3R1P1/4Kr1P/8 w - - 3 41;e2d3 f2d2;581;endgame hookMate mate mateIn1 oneMove
+01YDB;8/6p1/4k1N1/5R1P/4n1PK/8/5P2/r7 w - - 11 60;f2f3 a1h1;583;anastasiaMate endgame mate mateIn1 oneMove
+fr48H;2kr4/pppB1ppp/1q3p2/2b5/5PPP/2B5/PPP1Q3/1K1R4 b - - 0 22;d8d7 e2e8 d7d8 e8d8;561;endgame mate mateIn2 queensideAttack short
+sZkvj;r1bq1b1r/p2nnkp1/1p2p1Bp/2ppP2P/3P2Q1/2P5/PP3PP1/RNB1K2R b KQ - 5 13;f7g8 g4e6;569;kingsideAttack mate mateIn1 middlegame oneMove
+XNT8w;r2Br1k1/3Qnppp/p2R4/1p2p3/2q1P3/7P/PPP2PP1/2K4R b - - 2 19;e8d8 d7d8 a8d8 d6d8;563;backRankMate mate mateIn2 middlegame short
+OFtBN;1rbq1rk1/4nppp/p1p1p3/3pP1N1/3P4/8/PPQN1PPP/R4RK1 b - - 6 13;h7h6 c2h7;586;mate mateIn1 middlegame oneMove
+7yTPZ;8/5p1k/P3p1pp/1Qb1P3/2pq1P2/8/6PP/6RK w - - 1 40;b5b7 d4g1;551;endgame mate mateIn1 oneMove
+OJjix;2kr1b1r/pp1q1pp1/2p5/4P2p/4P1n1/5NP1/PPP3QP/R1B1K2R w KQ - 3 15;h2h3 d7d1;551;mate mateIn1 middlegame oneMove
+4lIuE;rR4k1/5ppp/2p1pnq1/r2p4/5Q2/7P/6P1/4R2K b - - 2 34;a8b8 f4b8 f6e8 b8e8;581;endgame mate mateIn2 short
+TrwST;5r1k/p4r1p/8/3pn2N/8/5B2/6PP/2Q2K2 w - - 0 35;c1c3 f7f3 g2f3 f8f3 c3f3 e5f3;574;advantage endgame fork long
+2O6km;rn3rk1/4qppp/ppbNp3/2pnP3/4Q3/3B1N2/PPP2PPP/2KR3R b - - 5 14;d5c3 e4h7;584;kingsideAttack mate mateIn1 middlegame oneMove
+NE6Nc;r1bq3r/ppp3kp/8/2bPp3/2B1n1pP/2N5/PPPQ2P1/R4R1K w - - 0 16;c3e4 d8h4;568;kingsideAttack mate mateIn1 middlegame oneMove
+0NNR1;r4rk1/p4ppp/b1p1pq2/3n2N1/4Q3/5N2/PPP2PPP/3RR1K1 b - - 4 16;h7h6 e4h7;598;master mate mateIn1 middlegame oneMove
+zWb6s;r1bqk2r/pp3pbp/6p1/3Bp3/3N4/2P1PQP1/PP3PP1/R3K2R b KQkq - 0 14;e5d4 f3f7;580;attackingF2F7 mate mateIn1 middlegame oneMove
+hPAti;5rk1/pbp3pp/2p3n1/8/4B3/2Q5/PPPB1qPP/R5K1 w - - 7 21;g1h1 f2f1 a1f1 f8f1;573;backRankMate mate mateIn2 middlegame sacrifice short
+VAelP;rb3rk1/1pqn2pp/2P2n2/3p1pB1/3P4/2N1Pb2/4BPPP/2RQ1RK1 w - - 0 18;e2f3 c7h2;597;kingsideAttack mate mateIn1 middlegame oneMove
+m3INH;3rr1k1/1pp1qppp/p1nb1n2/6B1/2P5/P1NP1b1P/1PQ1BPP1/3RR1K1 w - - 0 17;e2f3 e7e1 d1e1 e8e1;578;kingsideAttack mate mateIn2 middlegame pillsburysMate short
+ntjsB;7k/4BQp1/1p2pb1p/8/2p5/8/PPP1q1PP/5R1K w - - 5 34;e7f6 e2f1;577;endgame hangingPiece mate mateIn1 oneMove
+DUSrV;r3r2R/ppq1kpp1/2p5/2bn1BP1/8/5NP1/PP2QnK1/R1B5 b - - 3 22;e7d8 e2e8;555;mate mateIn1 middlegame oneMove
+jAeLt;5rk1/1p3p1p/4p1r1/3p1p2/1Q1P4/P1P4P/1P3q2/4R1RK b - - 1 35;g8h8 b4f8 g6g8 g1g8;588;endgame hangingPiece mate mateIn2 short
+cBxct;rn5k/1p3Qbp/p5p1/3P4/P1p1q3/2B4P/6P1/5R1K b - - 1 25;g7c3 f7f8;597;endgame master mate mateIn1 oneMove
+RPcu2;4r1k1/6pp/1pp5/p2n4/4N1P1/8/PP4P1/4R1K1 b - - 0 36;d5f6 e4f6 g7f6 e1e8;593;crushing discoveredAttack endgame short
+pBAMD;8/pp2pp2/7p/P3Pk2/1P3P2/2r1K2P/3R4/8 w - - 1 31;d2d3 c3d3 e3d3 f5f4;589;crushing endgame master rookEndgame short
+rKp93;r4rk1/1b1pqppp/p1n1p3/1p6/4Q3/2PB1N1P/P4PP1/3RR1K1 b - - 4 20;c6a5 e4h7;594;kingsideAttack mate mateIn1 middlegame oneMove
+cMiRK;6k1/2p3pp/p7/1p1b3q/6r1/2B1P1PP/PP3P2/2R2QK1 w - - 0 31;h3g4 h5h1;587;endgame master mate mateIn1 oneMove
+QjNa4;2r4r/2q1bpk1/p1p1pnp1/1p6/1PPP4/P4B2/1B2QPPP/3R1RK1 w - - 3 23;d4d5 c7h2;592;kingsideAttack master mate mateIn1 middlegame oneMove
+bnhsh;3N4/5k2/7p/3p2p1/1bpPp3/4P1P1/4KP1P/8 b - - 5 38;f7e7 d8c6 e7d6 c6b4;561;crushing endgame fork short
+acfyT;3r1k1r/1p3p1p/1p1b2p1/3B1bq1/3N4/P4Q1P/1P3PP1/R3R1K1 b - - 1 24;f5c8 f3f7;557;mate mateIn1 middlegame oneMove
+GhUAT;1k1r4/pp3p2/2B4P/q4Q2/3r4/2n5/PPR2P2/4K2R w K - 0 26;f5a5 d4d1;599;master mate mateIn1 middlegame oneMove
+PjbQE;6k1/5p2/2p2bp1/p2pP1P1/2bP3p/4BP2/P1R2KP1/1r6 w - - 0 29;g5f6 b1f1;567;endgame master mate mateIn1 oneMove operaMate
+uOV70;r2q1rk1/pp3pp1/2n2P1p/8/1bpP4/2N3B1/PPQ1b1PP/RB3RK1 b - - 0 18;e2f1 c2h7;581;mate mateIn1 middlegame oneMove
+4kSst;r6r/2Nk1pp1/p1p2q1p/3p4/8/8/PPP3PP/R1BQb2K w - - 1 17;c7a8 f6f1;592;mate mateIn1 middlegame oneMove
+zZTFP;1k1r4/ppp5/7p/3P1qp1/2P2p2/Q7/PP3PPP/4R1K1 w - - 0 25;e1e7 f5b1 e7e1 b1e1;560;endgame mate mateIn2 short
+hj9Ez;6k1/8/8/1R3rpp/P7/6K1/8/8 b - - 1 49;f5b5 a4b5 g8f7 b5b6 f7e6 b6b7;585;advancedPawn crushing endgame long
+Lrxyg;6k1/4rpb1/6p1/p5P1/P1Pp3P/1P1Q4/6K1/8 w - - 0 49;g2f3 e7e3 d3e3 d4e3;577;advantage endgame fork short
+KeEgv;B2krQ2/3p2pp/p7/1p2q3/8/8/PP3PPP/R5K1 w - - 2 24;f8f3 e5e1 a1e1 e8e1;551;backRankMate endgame mate mateIn2 sacrifice short
+rf0Rh;8/p6p/8/1R6/2PBp2k/P3Pb1P/3r1P2/6K1 w - - 4 34;b5b7 d2d1 g1h2 d1h1;597;endgame mate mateIn2 operaMate short
+Dg6JG;r5k1/bpp2ppp/p5q1/3PR3/1P6/7r/PB2QPP1/1R4K1 b - - 1 23;h3g3 e5e8 a8e8 e2e8;556;kingsideAttack mate mateIn2 middlegame short
+0HPrn;r2qk2r/pp1n1pp1/3bp3/8/3PP3/2P1BQ1b/PP1N2NP/R4RK1 b kq - 2 16;h3g2 f3f7;566;attackingF2F7 mate mateIn1 middlegame oneMove
+1eyou;r2qkbnr/1p1bpppp/p7/2p1p3/P1B1P3/1QPP4/1P3PPP/RNB1K2R b KQkq - 1 8;a8b8 c4f7;589;attackingF2F7 mate mateIn1 oneMove opening
+XTfCx;8/1r4k1/5p1p/2N3p1/5pP1/7P/5PK1/8 b - - 5 44;b7c7 c5e6 g7f7 e6c7;589;crushing endgame fork short
+NjOPa;1r3r1k/p1pb1PpQ/1q1p1b2/2p2P2/8/1B2R3/PPP3PP/R1B3K1 b - - 0 23;h8h7 e3h3 f6h4 h3h4;596;mate mateIn2 middlegame short
+vDFEW;r2q1rk1/pp3pp1/2p4p/3p4/1b1Q2b1/1P2PN2/PB4PP/R4RK1 b - - 2 18;g4f3 d4g7;594;kingsideAttack master mate mateIn1 middlegame oneMove
+sfSZ3;8/2R3pk/8/3B3p/2P2P1P/6PK/2r1r3/8 w - - 5 45;d5f3 e2h2;553;endgame mate mateIn1 oneMove
+sw6Bl;r3r1k1/pp3pbp/2p2np1/P6q/2P1p3/BP2PnP1/Q3NPBP/3R1R1K w - - 4 21;e2f4 h5h2;581;kingsideAttack mate mateIn1 middlegame oneMove
+olPLj;2r1q1k1/1br1bppp/p3pn2/1pPp4/3P2N1/P2QP3/1B3PPP/RB3RK1 b - - 8 18;f6g4 d3h7 g8f8 h7h8;589;kingsideAttack mate mateIn2 middlegame short
+GG0XN;7k/ppp3rp/8/5N1P/5q2/5r1B/6P1/2R1R2K b - - 0 34;g7f7 e1e8 f7f8 e8f8;575;mate mateIn2 middlegame short
+ZFsJC;r2q1rk1/p4ppp/1p2Nn2/8/8/2b1P1Q1/PP1R1PPP/R5K1 b - - 0 17;d8d2 g3g7;576;kingsideAttack mate mateIn1 middlegame oneMove
+AT08U;r4rk1/4qppp/2p1p3/1p1n4/p2P1P2/P2Q3P/1PB2PP1/R3R1K1 b - - 1 18;d5f4 d3h7;584;kingsideAttack mate mateIn1 middlegame oneMove
+FoyVn;8/1pp2Bk1/p5pp/4N3/8/P4RPb/1r2rP1P/4R1K1 w - - 3 32;e1e2 b2b1 e2e1 b1e1;577;endgame mate mateIn2 pillsburysMate short
+FIGd2;8/8/8/2k2p1p/1p3P1P/1PK5/5P2/8 w - - 0 50;c3c2 c5d4 c2d2 d4e4;575;crushing endgame pawnEndgame short
+KKdSI;4q1k1/5rpp/3Q4/8/8/8/PP4PP/5R1K w - - 5 35;f1f7 e8e1 f7f1 e1f1;596;endgame mate mateIn2 short
+m8AIl;r4rk1/ppp4p/4p1P1/3p3Q/3P1q2/2P1nN2/PP1N4/2K1R3 b - - 0 22;f4f5 h5h7;594;kingsideAttack mate mateIn1 middlegame oneMove
+vQIQL;r2q1rk1/5ppp/p7/1p2P3/1bnP4/3QB1NP/P4PP1/1BR3K1 b - - 0 25;c4e3 d3h7;593;kingsideAttack mate mateIn1 middlegame oneMove
+H5RK7;r4rk1/pp1qnpp1/2p4p/4Q2N/6b1/2PB4/PP3PPP/R4RK1 b - - 0 18;d7d3 e5g7;559;kingsideAttack mate mateIn1 middlegame oneMove
+xJ0hO;r2qk2r/pp1nbpp1/3N1np1/3Q4/8/6P1/PP3PBP/R1B2RK1 b kq - 2 15;e8f8 d5f7;554;mate mateIn1 oneMove opening
+wjvBn;r2qkbnr/ppp2ppp/3p4/8/2B1PQ2/7P/PPnK2P1/RNB4R b kq - 1 9;c2a1 f4f7;572;attackingF2F7 mate mateIn1 middlegame oneMove
+LRw2d;3r3k/6pp/2r5/2P5/1QN5/P6P/2qR1PP1/6K1 b - - 0 37;d8d2 b4b8 c6c8 b8c8 d2d8 c8d8;572;backRankMate endgame long mate mateIn3
+gH4DX;2Q3k1/pp2rppp/1b6/8/8/1q4PB/6PP/5R1K b - - 1 33;e7e8 c8e8;565;endgame hangingPiece mate mateIn1 oneMove
+WH61L;2k5/p1pq4/8/1pK3QP/1P6/2P5/8/8 b - - 8 42;a7a6 g5g8 d7d8 g8d8;579;crushing endgame queenEndgame short
+a7Oxl;4R3/k1p4p/pp5q/5b2/2r5/P4B2/5PP1/4R1K1 b - - 1 33;f5g6 e8a8;555;endgame mate mateIn1 oneMove
+s4dSs;r4rk1/5ppp/p1b1p3/2BqP3/5QP1/3P4/5P1P/R3R1K1 w - - 2 27;c5f8 d5h1;580;master mate mateIn1 middlegame oneMove
+jg822;4rrk1/1p3pp1/1pn4p/2p5/6Q1/P2PP1P1/1Bq2P1P/RR4K1 b - - 3 25;c2d3 g4g7;572;kingsideAttack mate mateIn1 middlegame oneMove
+bLDvy;r5k1/5ppp/3Rp3/3p4/8/1P2P2P/RB2bPP1/6K1 b - - 0 23;a8a2 d6d8;567;endgame mate mateIn1 oneMove
+Yx0hH;r3k2r/8/p1pqp3/2pp3p/3b2n1/2NP4/PPP3PP/R1B1QR1K w kq - 4 17;c3e2 d6h2;591;kingsideAttack mate mateIn1 middlegame oneMove
+lHtox;r5k1/R3Rp1p/1p4pB/3p4/4b1P1/1P5P/1Pr2P2/6K1 b - - 0 26;a8a7 e7e8;550;endgame mate mateIn1 oneMove pillsburysMate
+XRhTS;2kr4/1b2np2/p1q1p2B/2p1P3/7b/PPNB3P/2P1QPrK/4R1R1 w - - 1 24;g1g2 c6g2;597;mate mateIn1 middlegame oneMove
+ujJPy;r1bq1rk1/p3bppp/1p2p3/7n/3PQB2/5N2/PPB2PPP/R4RK1 b - - 3 14;c8d7 e4h7;574;kingsideAttack mate mateIn1 middlegame oneMove
+iQIhu;rn1q1rk1/1b1n1ppp/2p1p3/pp2N1N1/3P4/P5P1/1PQ1PPBP/R4RK1 b - - 5 13;d7e5 c2h7;597;kingsideAttack mate mateIn1 middlegame oneMove
+7RpFK;8/8/P2p2pp/P7/1P1b1P1k/3N2R1/r6P/7K w - - 0 44;g3f3 a2a1 f3f1 a1f1;557;crushing endgame master short
+0I67I;8/pr6/5k2/R4p2/6p1/4PKP1/P4P2/8 w - - 0 33;f3f4 b7b4 e3e4 b4e4;581;endgame mate mateIn2 rookEndgame short
+BQWEb;r5k1/2qnbpp1/2b1p2p/1pp5/4N1nP/1B1P1N2/1PPBQPP1/5RK1 w - - 4 19;f3g5 c7h2;597;mate mateIn1 middlegame oneMove
+bhghi;2r2k2/2P5/5Kp1/1p2p3/1P5P/R2p4/5P2/8 b - - 2 51;c8c7 a3a8 c7c8 a8c8;580;endgame mate mateIn2 rookEndgame short
+LkFF7;r4rk1/pp1n1ppp/1q1bpP2/1B1p4/6Q1/2n1B3/PPP3PP/R4R1K b - - 1 16;b6b5 g4g7;596;kingsideAttack mate mateIn1 middlegame oneMove
+zI1Er;2kr2nr/1bpp2pp/6q1/p1b2p2/PpPpP3/3P3P/1P1Q1PP1/RNBBR1K1 w - - 0 17;e4f5 g6g2;552;kingsideAttack mate mateIn1 oneMove opening
+ia7T0;r3Q2k/pp3Bpp/2p5/3p4/3q4/8/P4P2/4R1K1 b - - 1 35;a8e8 e1e8;570;backRankMate endgame mate mateIn1 oneMove
+BQFYw;b4rk1/4b2n/2q1p2p/1p3pp1/2pPP3/2P3BP/2BNQPP1/1R4K1 w - - 0 23;e4f5 c6g2;559;kingsideAttack mate mateIn1 middlegame oneMove
+n1FbK;4Q1k1/2R1Bpbp/p3p1p1/1p6/3r4/7q/5P2/4K3 b - - 1 39;g7f8 e8f8;583;endgame mate mateIn1 oneMove
+tjh0r;rn3k2/pp2b3/2p2q2/3B4/3P2br/2N3Q1/PPP2PPP/2K4R b - - 7 20;g4h5 g3g8;575;mate mateIn1 middlegame oneMove
+gYhKA;5k2/5p2/4pKp1/R2p3p/P4P2/1P4rP/8/8 b - - 1 41;g3f3 a5a8;570;endgame mate mateIn1 oneMove rookEndgame
+AQZP7;5rk1/p1pb2pp/2p5/1qPpp3/3PPP2/2P4B/2Q4P/5R1K w - - 0 27;h3d7 b5f1;587;endgame hangingPiece kingsideAttack mate mateIn1 oneMove
+gAEqV;6k1/R4p1p/5Pp1/4B1P1/3P2K1/8/p4r2/4q3 b - - 0 65;e1e3 a7a8;556;endgame mate mateIn1 oneMove
+6fTdc;r1b1k1nr/ppB2p1p/2n4b/3pP1q1/2BP4/2P2Q2/PP4PP/RN3RK1 b kq - 1 11;d5c4 f3f7;553;attackingF2F7 mate mateIn1 middlegame oneMove
+9Zmeh;6k1/6p1/4KpP1/7P/8/8/8/8 w - - 3 58;e6e7 f6f5 e7d6 f5f4 d6c5 f4f3;550;crushing endgame long pawnEndgame quietMove
+fXthe;8/3R4/6p1/5p1p/2k2PPP/3p1P2/1r3K2/8 w - - 1 59;f2e3 b2e2;596;endgame epauletteMate master mate mateIn1 oneMove rookEndgame
+5TqBn;r1r3k1/2qn2pp/pp2N3/5p2/P1p1b3/B3P3/1Q3PPP/1RR3K1 b - - 3 24;c7c6 b2g7;551;kingsideAttack mate mateIn1 middlegame oneMove
+S7fpQ;2rq1rk1/1b2bppp/p3pB2/1p6/n2P4/2N2N2/P1Q2PPP/1BR1R1K1 b - - 0 18;e7f6 c2h7;568;kingsideAttack mate mateIn1 oneMove opening
+UuTYW;r3r1k1/ppb2pp1/2p4p/2Ppq3/1P1N2b1/P3P3/4BPPP/R2Q1RK1 w - - 0 17;e2g4 e5h2;554;kingsideAttack master mate mateIn1 middlegame oneMove
+3xbuM;3R4/2n3pk/ppp1P1b1/3p2K1/3P2PP/P1P5/8/8 w - - 1 39;e6e7 c7e6;587;endgame mate mateIn1 oneMove
+8sQka;N4k1r/pb2npbp/2p1p1p1/2B5/4P3/8/PP2KP1P/3R4 b - - 0 17;b7a8 d1d8;585;endgame mate mateIn1 oneMove
+DypkU;r1bq1r1k/1p4p1/p3p2p/3p2N1/3b3P/3Q2P1/P3NPK1/1R3R2 b - - 0 20;d4f6 d3h7;571;master mate mateIn1 middlegame oneMove
+tNKau;r4knr/pb2q2p/3p1bp1/1p2P3/2pp4/1B3Q2/PPP2PPP/RNB1R1K1 w - - 1 19;e5f6 e7e1;568;hangingPiece kingsideAttack mate mateIn1 middlegame oneMove
+UmxHi;5r1k/Q5p1/2p1q2p/8/1b4R1/1P4PK/7P/8 b - - 4 37;h6h5 a7g7;569;endgame mate mateIn1 oneMove
+3RU5E;r1bq1rk1/p1p2ppp/1p1b1n1B/4p3/4P3/1BN3Q1/PPP2PPP/R4RK1 b - - 3 12;c8d7 g3g7;580;kingsideAttack mate mateIn1 middlegame oneMove
+2pHGv;4k3/1p6/5B2/3r4/P2b2N1/8/4KPP1/8 b - - 0 41;d4f6 g4f6 e8e7 f6d5;559;crushing endgame fork short
+X9FLc;b7/8/p6R/1p1pR2p/3r2N1/1P4kP/P5P1/6K1 w - - 2 36;h6h5 d4d1 e5e1 d1e1;589;endgame mate mateIn2 short
+OEU4M;6k1/5pp1/7p/4bQ2/1P4P1/4B3/3R3K/q7 w - - 14 46;h2h3 a1h1 d2h2 h1h2;588;endgame mate mateIn2 short
+QBqsN;1r2k2r/pbpp1p1p/1p6/2b5/2B1n3/P1N5/1PP2PPP/R1B2RK1 w k - 0 12;f1e1 c5f2 g1f1 f2e1;591;advantage fork middlegame short
+kuQ1T;3R1rk1/5p1p/p4Pp1/4b3/1q5Q/8/6PP/3R3K b - - 0 33;b4h4 d8f8 g8f8 d1d8;565;attraction endgame mate mateIn2 short
+hJ4Yn;r5k1/p1p3p1/2nqb2p/3p4/4P1n1/2P2r1P/PPQNBPP1/4RRK1 w - - 0 19;e2f3 d6h2;573;mate mateIn1 middlegame oneMove
+djgdP;8/4n1kp/q3ppp1/3pQ3/3P4/2P1R3/5PPP/r4NK1 w - - 0 28;e5e6 a1f1;577;endgame master mate mateIn1 oneMove
+8YQP4;4Q3/1p5k/b3p1pP/3pP1q1/3P4/P1P5/1P6/1K6 b - - 1 43;h7h6 e8h8;586;endgame mate mateIn1 oneMove
+8smtx;4r1k1/p4p2/2pbq2p/3p2p1/8/1P3Q1P/P1P1NPP1/3R2K1 w - - 2 23;e2d4 e6e1 d1e1 e8e1;559;endgame kingsideAttack master mate mateIn2 pillsburysMate sacrifice short
+aXOD2;5r1k/2q4p/r5p1/pp4RQ/3p4/1B2pp1P/PPP5/6RK b - - 2 36;g6h5 g5g8 f8g8 g1g8;565;endgame mate mateIn2 operaMate short
+4q3CA;r1bq1r1k/1ppn2b1/1p2N2p/3Pp3/2P2pQ1/3B3P/PP3PP1/R3R1K1 b - - 0 23;d7f6 g4g7;580;kingsideAttack mate mateIn1 middlegame oneMove
+w8zu9;r2qk2r/pppb1ppp/2nb1n2/4p1N1/8/1Q4P1/PP1PPPBP/RNB2RK1 b kq - 5 9;h7h6 b3f7;557;attackingF2F7 mate mateIn1 oneMove opening
+Mvenh;6k1/5p1p/2N1pb2/3b1p2/3B1P2/P1P3PP/1P3R1K/1r6 w - - 3 33;d4f6 b1h1;589;endgame master mate mateIn1 oneMove operaMate
+bSz8A;4r2k/2QR2bp/p5p1/1p2Pp2/5P2/PqB5/1P4PP/3R3K w - - 10 34;d7g7 b3d1 c3e1 d1e1;562;backRankMate endgame hangingPiece mate mateIn2 short
+u9eTZ;6k1/1p1Rp2p/1pp3p1/4P1N1/5r2/4n3/PP4PP/6K1 w - - 0 26;d7e7 f4f1;565;endgame mate mateIn1 oneMove
+aoUF7;5rk1/6p1/7p/1P2P3/PbN1R1P1/1Pp4P/2P5/2K5 w - - 7 36;h3h4 f8f1 e4e1 f1e1;578;endgame mate mateIn2 short
+qoFzJ;r4rk1/ppq2pp1/2p1pn1p/4P1N1/7P/2PQP3/PP4P1/1K1R3R b - - 0 16;f6d5 d3h7;556;mate mateIn1 middlegame oneMove
+8K5XE;2r3k1/1R6/6p1/5p2/8/p5P1/P3r2P/3R3K b - - 2 33;c8c2 d1d8 e2e8 d8e8;584;endgame mate mateIn2 rookEndgame short
+illHU;r4rk1/pp3ppp/2p1bq2/6N1/3P1n1P/P3N3/1PQ2PP1/R4RK1 b - - 2 17;e6d7 c2h7;584;kingsideAttack mate mateIn1 middlegame oneMove
+1D7ZV;r2q1rk1/2p2pp1/p3b2p/1p2P3/3b4/3Q4/P1BB1PPP/3RR1K1 b - - 3 18;c7c5 d3h7;560;mate mateIn1 middlegame oneMove
+cQO35;2kr4/ppp5/1r2p2p/8/1P1pPQ2/3q1P2/1PR4P/1K5R b - - 1 31;b6b4 f4c7;592;endgame mate mateIn1 oneMove queensideAttack
+oqpkP;r3qrk1/pp1b1p2/2n1pn2/3p2NB/3P3P/2N1P3/PPQ2PP1/R3K2R b KQ - 0 14;f6h5 c2h7;578;mate mateIn1 middlegame oneMove
+RAKWL;Q1b1k1nr/5ppp/p7/8/3q4/1P6/P5PP/R1B2BKR w k - 1 15;c1e3 d4e3;567;hangingPiece mate mateIn1 middlegame oneMove
+mKbAo;r4rk1/1bpn1pbp/pp1p2p1/8/PP1Pq3/4PN1P/4BPPB/R2Q1RK1 w - - 0 15;f3d2 e4g2;591;kingsideAttack master mate mateIn1 middlegame oneMove
+6uWId;8/8/3P4/5R1p/1P3P1P/1kp3r1/8/2K5 w - - 0 63;f5h5 g3g1;569;endgame mate mateIn1 oneMove rookEndgame
+8fJHJ;r4br1/4k3/p1p1ppqp/4R3/7Q/2N5/PP3PPP/5RK1 w - - 1 20;f1e1 g6g2;576;kingsideAttack mate mateIn1 middlegame oneMove
+PZ4zK;r1bqkbnr/pp1ppp1p/2n5/2p3p1/2P5/4P1P1/PP1P1PBP/RNBQK1NR b KQkq - 0 4;f7f6 d1h5;592;mate mateIn1 oneMove opening
+vT5K9;b7/P6p/4k1p1/5p2/3B3P/4P1P1/2r2P2/1R4K1 w - - 3 37;b1b8 c2c1 g1h2 c1h1;583;endgame mate mateIn2 operaMate short
+Q3yKK;4r1k1/Qpp5/4q2p/6p1/8/7P/Pb3PPB/3r1RK1 w - - 0 29;f1d1 e6e1 d1e1 e8e1;571;backRankMate endgame mate mateIn2 sacrifice short
+xkvQY;1k2r3/pp3pp1/2pQ3p/8/7P/2P5/PP3Pq1/2KR4 b - - 1 27;b8a8 d6d8 e8d8 d1d8;569;backRankMate endgame mate mateIn2 sacrifice short
+i1PKX;4r1k1/p1p3p1/3b3p/3n4/8/2PPB2P/PP3PP1/RN4K1 w - - 2 21;e3a7 e8e1;598;endgame mate mateIn1 oneMove pillsburysMate
+XtUci;3q2k1/p4pp1/1p2pb1p/4n3/Q3B3/2P1BP2/PP3P1P/6K1 b - - 1 24;d8c7 a4e8;589;endgame mate mateIn1 oneMove
+GUNG9;3r1rk1/1pqbbppp/4p3/1p2P3/2pPQ3/8/PPB2PPP/RN2R1K1 b - - 1 18;d7c6 e4h7;570;kingsideAttack mate mateIn1 middlegame oneMove
+TWUAZ;r1br2k1/pp1n1ppp/1qp5/4p3/4P3/2NQPN1P/PPP3P1/R2R2K1 b - - 4 13;d7c5 d3d8 b6d8 d1d8;550;backRankMate mate mateIn2 middlegame short
+Ua7tq;r4rk1/p4ppp/3qp3/2pp4/3P2n1/3Q4/PPPN1PPP/R4RK1 w - - 0 14;d4c5 d6h2;584;kingsideAttack mate mateIn1 middlegame oneMove
+WyDN2;4k2r/p1pr1p2/7p/4P3/3pQ3/3P1nPq/PPP2P1P/R1B2R1K w k - 3 22;e4f3 h3f1;582;hangingPiece kingsideAttack mate mateIn1 middlegame oneMove
